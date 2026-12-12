@@ -2,6 +2,6 @@ source=TAKR
 version=62
 serial=790431c7e8d856a2293193a7284f9e5a
 expires=2026-12-21T18:45:43Z
-fetched=2026-12-11T09:11:30Z
+fetched=2026-12-12T05:49:17Z
 sha256=5ac6aabbb9646db236e912584fec2271e5b4bdb80277f09489ded44ccc1f6b5d
 entry_id=6069cc28-048f-46b0-b8a5-22a72baf45fd
