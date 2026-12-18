@@ -1,0 +1,11 @@
+profile=nubia
+label=Nubia (努比亚 / 红魔)
+aliases=nubia,redmagic
+source=TAKR
+version=70
+serial=e6b9df76915c2fd4d14d50f151b88c13
+manufacturer=nubia
+form_factor=PHONE
+expires=2026-12-30T06:55:29Z
+updated=2026-12-18T18:27:30Z
+sha256=96dc59af1066f513fbea32b54f40cc088410fd85e51620d22d9585b38bb0310b

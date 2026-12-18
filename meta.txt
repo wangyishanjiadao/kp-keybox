@@ -1,7 +1,11 @@
+profile=oneplus
+label=OnePlus (一加 / 默认)
+aliases=oneplus
 source=TAKR
-version=62
-serial=790431c7e8d856a2293193a7284f9e5a
-expires=2026-12-21T18:45:43Z
-fetched=2026-12-18T12:36:29Z
-sha256=5ac6aabbb9646db236e912584fec2271e5b4bdb80277f09489ded44ccc1f6b5d
-entry_id=6069cc28-048f-46b0-b8a5-22a72baf45fd
+version=71
+serial=19c0253ba1bf9bf62af2d1c20e98f828
+manufacturer=OnePlus
+form_factor=PHONE
+expires=2026-12-27T21:33:31Z
+updated=2026-12-18T18:27:30Z
+sha256=bf52cf76a8cb92fca661af24761295b8b88c884a257da59394b755b5765970e9

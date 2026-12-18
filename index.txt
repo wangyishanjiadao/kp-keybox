@@ -1,0 +1,7 @@
+# kp-keybox 机型索引表（纯人工维护，字段以 | 分隔）
+# 格式: id|显示名|匹配别名(逗号分隔小写)|key路径|meta路径|版本|到期时间|序列号
+default=oneplus
+oneplus|OnePlus (一加 / 默认)|oneplus|keys/oneplus/key|keys/oneplus/meta.txt|71|2026-12-27T21:33:31Z|19c0253ba1bf9bf62af2d1c20e98f828
+nubia|Nubia (努比亚 / 红魔)|nubia,redmagic|keys/nubia/key|keys/nubia/meta.txt|70|2026-12-30T06:55:29Z|e6b9df76915c2fd4d14d50f151b88c13
+realme|realme (真我)|realme|keys/realme/key|keys/realme/meta.txt|68|2026-12-27T07:54:08Z|cc1a391fa2d595cd36f20144f03666c
+xiaomi|Xiaomi (小米 / 红米 / POCO)|xiaomi,redmi,poco|keys/xiaomi/key|keys/xiaomi/meta.txt|20261218|2026-12-27T06:38:31Z|4773c678fec6dbd1c1adf0daf5498190

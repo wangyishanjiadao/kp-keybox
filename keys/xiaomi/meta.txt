@@ -1,0 +1,11 @@
+profile=xiaomi
+label=Xiaomi (小米 / 红米 / POCO)
+aliases=xiaomi,redmi,poco
+source=TAKR
+version=20261218
+serial=4773c678fec6dbd1c1adf0daf5498190
+manufacturer=Xiaomi
+form_factor=
+expires=2026-12-27T06:38:31Z
+updated=2026-12-18T20:37:37Z
+sha256=6c70cec8ef15fcfe0b57156d028b13c261436c1dcd77ce5337134abc07ef3d86

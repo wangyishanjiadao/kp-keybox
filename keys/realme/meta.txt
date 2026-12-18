@@ -1,0 +1,11 @@
+profile=realme
+label=realme (真我)
+aliases=realme
+source=TAKR
+version=68
+serial=cc1a391fa2d595cd36f20144f03666c
+manufacturer=realme
+form_factor=
+expires=2026-12-27T07:54:08Z
+updated=2026-12-18T18:44:30Z
+sha256=3ef293190985f725e7da8ebd0f199a0deb8b6933d7508c9e9e7444740d1cc401
